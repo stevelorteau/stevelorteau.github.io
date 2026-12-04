@@ -12,7 +12,7 @@ about:
       href: mailto:steve.lorteau@uqo.ca
     - icon: bank
       text: UQO Profile
-      href: [https://uqo.ca/profil/lortst01](https://uqo.ca/profil/lortst01)
+      href: https://uqo.ca/profil/lortst01
     - text: SSRN
       href: https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=2195187
     - text: ORCID
