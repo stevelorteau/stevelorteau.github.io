@@ -1,0 +1,30 @@
+project:
+  type: website
+  resources:
+    - "files/**"
+
+website:
+  title: "Steve Lorteau"
+  site-url: "https://stevelorteau.github.io"
+  navbar:
+    background: primary
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: presentations.qmd
+        text: Presentations & Teaching
+      - href: cv.qmd
+        text: CV
+    right:
+      - icon: github
+        href: https://github.com/YOUR-USERNAME
+      - text: "ORCID"
+        href: https://orcid.org/YOUR-ORCID
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true

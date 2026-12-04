@@ -1,0 +1,32 @@
+---
+title: "Steve Lorteau, S.J.D."
+subtitle: "Professeur, Département de droit — Université du Québec en Outaouais (UQO)"
+image: files/profile.jpg
+about:
+  template: trestles
+  image-shape: round
+  image-width: 12em
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:steve.lorteau@uqo.ca
+    - icon: bank
+      text: UQO Profile
+      href: [https://uqo.ca/profil/lortst01](https://uqo.ca/profil/lortst01)
+    - text: SSRN
+      href: https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=2195187
+    - text: ORCID
+      href: https://orcid.org/0000-0003-4868-3966
+    - text: Google Scholar
+      href: https://scholar.google.com/citations?user=P0yeQYAAAAAJ
+---
+
+## Research Interests
+
+I am an interdisciplinary legal researcher and tenure-track professor at the Université du Québec en Outaouais (UQO). My research sits at the intersection of **climate change law**, **Canadian municipal law**, **climate change litigation**, **environmental psychology**, and **generative AI in legal education**.
+
+## Current Projects
+
+* **Municipal Zoning & AI Infrastructure:** Examining institutional frictions in municipal zoning and governance of data centers in Quebec.
+* **Climate Emotions & Litigation:** Empirical and longitudinal investigations into climate distress, coping mechanisms, and psychological harms in climate litigation.
+* **Generative AI in Legal Pedagogy:** Developing practical frameworks and empirical evaluations for integrating AI tools into law school curricula.

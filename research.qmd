@@ -1,0 +1,23 @@
+---
+title: "Research & Pre-registrations"
+---
+
+## Pre-registrations & Empirical Protocols (OSF)
+
+::: {.callout-note appearance="minimal"}
+**Longitudinal Climate Emotions and Parent–Adolescent Communication**  
+*Status:* Data collection / Analysis in progress | *Repository:* [OSF Pre-registration](https://osf.io/) | [Analysis Scripts (GitHub)](https://github.com/)
+:::
+
+---
+
+## Working Papers & Drafts
+
+* **Institutional Frictions of Climate-Oriented Zoning Reforms** (2026)  
+  [SSRN Working Paper](https://ssrn.com/) · [Draft PDF](files/papers/zoning-draft.pdf)
+
+---
+
+## Selected Publications
+
+* Lorteau, S., & Sarro, D. (2026). Artificial Intelligence in Legal Education: A Scoping Review. *The Law Teacher*. [Publisher Link](https://doi.org/...) · [Preprint PDF](files/papers/ai-legal-ed-scoping.pdf)

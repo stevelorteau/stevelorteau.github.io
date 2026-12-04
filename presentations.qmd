@@ -1,0 +1,11 @@
+---
+title: "Presentations & Workshops"
+---
+
+## 2026
+
+* **Rencontre d'information sur les postes d'auxiliaire juridique** — *Département de droit, UQO*  
+  [View HTML Slides](files/slides/auxiliaire-juridique.html) · [Download PDF](files/slides/auxiliaire-juridique.pdf)
+
+* **Data Centers and Municipal Zoning in Quebec** — *Midis de la recherche, UQO*  
+  [Download Slides (PPTX)](files/slides/data-centers-uqo.pptx)
