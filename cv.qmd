@@ -3,11 +3,11 @@ title: "Curriculum Vitae"
 toc: true
 ---
 
-**Steve Lorteau**  
-Professor, Département de droit  
-Université du Québec en Outaouais (UQO)  
-Email: [steve.lorteau@uqo.ca](mailto:steve.lorteau@uqo.ca) · [LinkedIn](https://www.linkedin.com/in/slorteau/)
-[Profile](https://uqo.ca/profil/lortst01)
+**Steve Lorteau**\
+Professor, Département de droit\
+Université du Québec en Outaouais (UQO)\
+Email: [steve.lorteau\@uqo.ca](mailto:steve.lorteau@uqo.ca) \
+[LinkedIn](https://www.linkedin.com/in/slorteau/) · [Profile](https://uqo.ca/profil/lortst01)
 
 ## Research Fields
 
@@ -26,10 +26,10 @@ Email: [steve.lorteau@uqo.ca](mailto:steve.lorteau@uqo.ca) · [LinkedIn](https:/
 
 ## Education
 
-- **Doctor of Juridical Science (S.J.D.)**, Faculty of Law, University of Toronto (2021 – 2026)  
-  *Dissertation:* *The Institutional Frictions of Climate-Oriented Zoning Reforms* (defended April 30, 2026)  
+- **Doctor of Juridical Science (S.J.D.)**, Faculty of Law, University of Toronto (2021 – 2026)\
+  *Dissertation:* *The Institutional Frictions of Climate-Oriented Zoning Reforms* (defended April 30, 2026)\
   *Supervisor:* Andrew Green · *Committee:* Larissa Katz & Kate J. Neville · *Examiners:* Jim Phillips & Cherie Metcalf
-- **Master of Laws (LL.M.)**, Faculty of Law, University of Toronto (2020 – 2021)  
+- **Master of Laws (LL.M.)**, Faculty of Law, University of Toronto (2020 – 2021)\
   *Thesis:* [*The State as Polluter Challenge in Climate Law*](https://utoronto.scholaris.ca/items/305cb506-c5d4-4fcf-bac5-bbf45aae5864) · *Supervisor:* Dean Jutta Brunnée
 - **Juris Doctor (J.D.) – National Program**, Faculty of Law, University of Ottawa (2018 – 2019)
 - **Licentiate in Law (LL.L.)**, Faculty of Law, University of Ottawa (2015 – 2018)
@@ -45,22 +45,22 @@ Email: [steve.lorteau@uqo.ca](mailto:steve.lorteau@uqo.ca) · [LinkedIn](https:/
 ## Teaching Experience
 
 | Term | Course | Institution | Language |
-|:---|:---|:---|:---|
-| Winter 2027 | Stage pratique I (`DRT 5003`) | UQO | French |
+|:-----------------|:-----------------|:-----------------|:-----------------|
+| Winter 2027 | Stage pratique I (DRT 5003) | UQO | French |
 | Winter 2027 | Introduction au droit et à la recherche juridique (`DRT 1303`) | UQO | French |
-| Fall 2026 | Stage pratique II (`DRT 5023`) | UQO | French |
-| Fall 2026 | Stage pratique I (`DRT 5003`) | UQO | French |
-| Fall 2026 | Droit administratif (`DRT 1423`) | UQO | French |
-| Fall 2026 | Introduction au droit et à la recherche juridique (`DRT 1303`) | UQO | French |
-| Winter 2026 | Droit des biens (`CML 1508`) | University of Ottawa | French |
-| Winter 2026 | Property (`CML 4347`) | University of Ottawa | English |
-| Winter 2026 | Compétences et habiletés juridiques – Partie 2 (`CML 16112`) | University of Ottawa | French |
-| Fall 2025 | Droit municipal (`CML 3503`) | University of Ottawa | French |
-| Fall 2025 | Compétences et habiletés juridiques – Partie 1 (`CML 16111`) | University of Ottawa | French |
-| Winter 2025 | Property – Part 2 (`CML 11081`) | University of Ottawa | English |
-| Winter 2025 | Droit municipal (`CML 3503`) | University of Ottawa | French |
-| Fall 2024 | Property – Part 1 (`CML 11081`) | University of Ottawa | English |
-| Fall 2024 | Droit de l’environnement (`CML 3769`) | University of Ottawa | French |
+| Fall 2026 | Stage pratique II (DRT 5023) | UQO | French |
+| Fall 2026 | Stage pratique I (DRT 5003) | UQO | French |
+| Fall 2026 | Droit administratif (DRT 1423) | UQO | French |
+| Fall 2026 | Introduction au droit et à la recherche juridique (DRT 1303) | UQO | French |
+| Winter 2026 | Droit des biens (CML 1508) | University of Ottawa | French |
+| Winter 2026 | Property (CML 4347) | University of Ottawa | English |
+| Winter 2026 | Compétences et habiletés juridiques – Partie 2 (CML 16112) | University of Ottawa | French |
+| Fall 2025 | Droit municipal (CML 3503) | University of Ottawa | French |
+| Fall 2025 | Compétences et habiletés juridiques – Partie 1 (CML 16111) | University of Ottawa | French |
+| Winter 2025 | Property – Part 2 (CML 11081) | University of Ottawa | English |
+| Winter 2025 | Droit municipal (CML 3503) | University of Ottawa | French |
+| Fall 2024 | Property – Part 1 (CML 11081) | University of Ottawa | English |
+| Fall 2024 | Droit de l’environnement (CML 3769) | University of Ottawa | French |
 
 ## Funded Research Projects
 
@@ -68,203 +68,203 @@ I serve as Principal Investigator (\$39,890) and Co-Investigator (\$1,249,121) o
 
 ### Principal Investigator
 
-- **Integrating AI in Legal Education: A Practical Guide** (with Doug Sarro)  
+- **Integrating AI in Legal Education: A Practical Guide** (with Doug Sarro)\
   *Canadian Bar Association, Law for the Future Fund* (\$15,012), 2025–2026 · [Award Announcement](https://cba.org/news/2025-law-for-the-future-fund-grants/)
 
-- **Exploring psychological harms in climate litigation: Exploring legal challenges and opportunities** (Partner: Ecojustice)  
+- **Exploring psychological harms in climate litigation: Exploring legal challenges and opportunities** (Partner: Ecojustice)\
   *SSHRC Partnership Engage Grant* (\$24,878), 2025–2026 · [Award Announcement](https://sshrc-crsh.canada.ca/en/competition-results/award-recipients/2025/partnership-engage-grants-march.aspx)
 
 ### Co-Investigator
 
-- **Adolescent mental health in the face of climate change: Gaining longitudinal insights from the All Our Families cohort** (PI: Sheri Madigan)  
+- **Adolescent mental health in the face of climate change: Gaining longitudinal insights from the All Our Families cohort** (PI: Sheri Madigan)\
   *CIHR Project Grant* (\$719,098), 2025–2031 · [Award Record](https://webapps.cihr-irsc.gc.ca/decisions/p/project_details.html?applId=508549&lang=en)
 
-- **Youth perceptions of climate change and pro-environmental behaviors: The role of attachment theory and parent-child discussions** (PI: Jean-François Bureau)  
+- **Youth perceptions of climate change and pro-environmental behaviors: The role of attachment theory and parent-child discussions** (PI: Jean-François Bureau)\
   *SSHRC Insight Grant* (\$350,650), 2025–2030 · [Award Announcement](https://sshrc-crsh.canada.ca/en/competition-results/award-recipients/2024/insight-grants.aspx)
 
-- **Partnering with Canadian Youth to Co-Design a Toolkit to Support Youth who Experience Climate-Related Distress** (PI: Audrey-Ann Deneault)  
+- **Partnering with Canadian Youth to Co-Design a Toolkit to Support Youth who Experience Climate-Related Distress** (PI: Audrey-Ann Deneault)\
   *CIHR Catalyst Grant: Healthy Youth* (\$100,000), 2024–2025 · [Award Record](https://webapps.cihr-irsc.gc.ca/decisions/p/project_details.html?applId=499261&lang=en)
 
-- **Détresse climatique et sécurité d’attachement des jeunes francophones en contexte minoritaire : Le rôle des conversations parent-enfant** (PI: Jean-François Bureau)  
+- **Détresse climatique et sécurité d’attachement des jeunes francophones en contexte minoritaire : Le rôle des conversations parent-enfant** (PI: Jean-François Bureau)\
   *Consortium national de formation en santé (CNFS)* (\$39,864), 2024–2026
 
-- **Understanding how parents support their children in the face of climate change: A mixed-methods study** (PI: Audrey-Ann Deneault)  
+- **Understanding how parents support their children in the face of climate change: A mixed-methods study** (PI: Audrey-Ann Deneault)\
   *SSHRC Partnership Engage Grant* (\$25,000), 2024–2026 · [Award Announcement](https://sshrc-crsh.canada.ca/results-resultats/recipients-recipiendaires/2024/peg-sep-may-2024-eng.aspx)
 
-- **Co-création d’une boîte à outils numérique pour aider les jeunes vivant de la détresse psychologique due aux changements climatiques** (PI: Audrey-Ann Deneault)  
+- **Co-création d’une boîte à outils numérique pour aider les jeunes vivant de la détresse psychologique due aux changements climatiques** (PI: Audrey-Ann Deneault)\
   *Université de Montréal, Knowledge Mobilization Grant* (\$14,509), 2025–2026
 
 ## Publications
 
 ### Peer-Reviewed Journal Articles
 
-- **Canada 2025: Winery Acquisitions, Health Risks, and Trademark Boundaries**  
+- **Canada 2025: Winery Acquisitions, Health Risks, and Trademark Boundaries**\
   *Jus Vini: Journal of Wine & Spirits Law* (in press)
 
-- **Artificial Intelligence in Legal Education: A Scoping Review** (with Doug Sarro)  
+- **Artificial Intelligence in Legal Education: A Scoping Review** (with Doug Sarro)\
   *The Law Teacher*, 2026, pp. 1–25 · [DOI](https://doi.org/10.1080/03069400.2025.2592440) *(Featured on AI Law Blawg)*
 
-- **Disentangling the association between climate emotions and mental health outcomes** (with Audrey-Ann Deneault, Ross Neville & Jessica A. Stern)  
+- **Disentangling the association between climate emotions and mental health outcomes** (with Audrey-Ann Deneault, Ross Neville & Jessica A. Stern)\
   *Journal of Affective Disorders*, Vol. 407, 2026, 121697 · [DOI](https://doi.org/10.1016/j.jad.2026.121697)
 
-- **Parent–adolescent communication about climate change: Associations with climate distress, coping, and pro-environmental behaviors** (with Jean-François Bureau, Ariane J. Gauthier, Shanna With, Ana Karen Espinosa Becerra, Sonia Elissa Hull, Nicole Racine & Audrey-Ann Deneault)  
+- **Parent–adolescent communication about climate change: Associations with climate distress, coping, and pro-environmental behaviors** (with Jean-François Bureau, Ariane J. Gauthier, Shanna With, Ana Karen Espinosa Becerra, Sonia Elissa Hull, Nicole Racine & Audrey-Ann Deneault)\
   *Current Psychology*, Vol. 45, No. 18, 2026, 1516 · [DOI](https://doi.org/10.1007/s12144-026-10019-6)
 
-- **Daily triggers of climate distress and coping strategies in Canadian youth: A photovoice study** (with Christina Kim-Shin, Laurélie Dubé, Laura-Jeanne Guay, Rihem Bouamoucha, Jean-François Bureau, Nicole Racine & Audrey-Ann Deneault)  
+- **Daily triggers of climate distress and coping strategies in Canadian youth: A photovoice study** (with Christina Kim-Shin, Laurélie Dubé, Laura-Jeanne Guay, Rihem Bouamoucha, Jean-François Bureau, Nicole Racine & Audrey-Ann Deneault)\
   *Environmental Psychology Research*, Vol. 1, No. 2, 2026, e70008 · [DOI](https://doi.org/10.1002/epr2.70008)
 
-- **Canada 2024: Clarifying Use and Non-Use in Trademark Law**  
+- **Canada 2024: Clarifying Use and Non-Use in Trademark Law**\
   *Jus Vini: Journal of Wine & Spirits Law*, Vol. 1, 2025, pp. 99–108 · [Publisher](https://www.lgdj.fr/jus-vini-2025-n1-9782386002328.html)
 
-- **Satisfied and Secured—An Integration of Self-Determination Theory and Attachment Theory in the Environmental Domain** (with Jean-François Bureau, Ariane J. Gauthier, Shanna With, Audrey-Ann Deneault, Nicole Racine, Simon G. Beaudry & Luc G. Pelletier)  
+- **Satisfied and Secured—An Integration of Self-Determination Theory and Attachment Theory in the Environmental Domain** (with Jean-François Bureau, Ariane J. Gauthier, Shanna With, Audrey-Ann Deneault, Nicole Racine, Simon G. Beaudry & Luc G. Pelletier)\
   *European Journal of Investigation in Health, Psychology and Education*, Vol. 15, No. 4, 2025, 62, pp. 1–23 · [DOI](https://doi.org/10.3390/ejihpe15040062)
 
-- **Do climate concerns and worries predict energy preferences? A meta-analysis** (with Parker Muzzerall, Audrey-Ann Deneault, Emily Huddart Kennedy, Rhéa Rocque, Nicole Racine & Jean-François Bureau)  
+- **Do climate concerns and worries predict energy preferences? A meta-analysis** (with Parker Muzzerall, Audrey-Ann Deneault, Emily Huddart Kennedy, Rhéa Rocque, Nicole Racine & Jean-François Bureau)\
   *Energy Policy*, Vol. 190, July 2024, 114149 · [DOI](https://doi.org/10.1016/j.enpol.2024.114149) *(Cited before the Australian Senate Standing Committees on Environment and Communications; top 1% SciVal Topic Prominence)*
 
-- **Canada 2023: Clarifying Use in Trademark Law**  
+- **Canada 2023: Clarifying Use in Trademark Law**\
   *Jus Vini: Journal of Wine & Spirits Law*, Vol. 1, 2024, pp. 125–132 · [Publisher](https://www.lgdj.fr/jus-vini-2024-n1-9782386000768.html)
 
-- **The potential of international ‘State-as-polluter’ litigation**  
+- **The potential of international ‘State-as-polluter’ litigation**\
   *Review of European, Comparative & International Environmental Law (RECIEL)*, Vol. 32, No. 2, 2023, pp. 259–266 · [DOI](https://doi.org/10.1111/reel.12492) *(Cited by BIICL and the Hague Academy of International Law; featured on Just Security; top 5% Altmetric)*
 
-- **Canada 2022: Place of Origin Descriptors, Amarone and More Cowbell**  
+- **Canada 2022: Place of Origin Descriptors, Amarone and More Cowbell**\
   *Jus Vini: Journal of Wine & Spirits Law*, Vol. 1, 2023, pp. 117–126
 
-- **Canada 2021: Disputed Territories, Comparative Advertising, and Trademarks**  
+- **Canada 2021: Disputed Territories, Comparative Advertising, and Trademarks**\
   *Jus Vini: Journal of Wine & Spirits Law*, Vol. 1, 2022, pp. 87–102
 
-- **Contractual Carbon Fees: A Proposal**  
+- **Contractual Carbon Fees: A Proposal**\
   *McGill Journal of Sustainable Development Law*, Vol. 15, No. 2, 2020, pp. 176–201 · [PDF](https://www.mjsdl.com/s/steve_lorteau_contractualcarbonfees.pdf) *(Cited by UNCITRAL; featured on Private Law Theory Blog and Legal Theory Blog)*
 
-- **A Purposive Approach to Wine Regulation: Royal Demaria v Lieutenant Governor in Council**  
+- **A Purposive Approach to Wine Regulation: Royal Demaria v Lieutenant Governor in Council**\
   *Jus Vini: Journal of Wine & Spirits Law*, Vol. 2, 2019, pp. 231–240
 
-- **La philosophie du droit systématique de l’encyclopédiste Antoine-Gaspard Boucher d’Argis**  
+- **La philosophie du droit systématique de l’encyclopédiste Antoine-Gaspard Boucher d’Argis**\
   *Recherches sur Diderot et sur l’Encyclopédie*, Vol. 54, 2019, pp. 147–164 · [DOI](https://doi.org/10.4000/rde.6247) *(Cited in ENCCRE)*
 
-- **A Comparative Analysis of Skin-Contact Wine Definitions in Ontario and South Africa**  
+- **A Comparative Analysis of Skin-Contact Wine Definitions in Ontario and South Africa**\
   *Journal of Wine Research*, Vol. 29, No. 4, 2018, pp. 265–277 · [DOI](https://doi.org/10.1080/09571264.2018.1532881) *(Cited in The Oxford Companion to Wine, 5th ed., 2023)*
 
-- **China’s South China Sea Claims as “Unprecedented”: Sceptical Remarks**  
+- **China’s South China Sea Claims as “Unprecedented”: Sceptical Remarks**\
   *Canadian Yearbook of International Law*, Vol. 55, 2018, pp. 72–112 · [DOI](https://doi.org/10.1017/cyl.2018.6) *(Cited in The Forge Magazine, Australian Defence College)*
 
 ### Peer-Reviewed Chapters
 
-- **The Potential and Challenges of Climate Litigation Raising the Psychological Impacts of Climate Change** (forthcoming)  
+- **The Potential and Challenges of Climate Litigation Raising the Psychological Impacts of Climate Change** (forthcoming)\
   In Sophie Nunnelley & Jennifer Chandler (eds.), *Rethinking Canadian Mental Health Law: Emerging Debates, Technologies and Pathways Forward*, University of Toronto Press
 
-- **Transnational Climate Litigation Norms** (with Rakhyun E. Kim)  
+- **Transnational Climate Litigation Norms** (with Rakhyun E. Kim)\
   In D. Fiorino, T. Eisenstadt & A. Ahluwalia (eds.), *Elgar Encyclopedia of Climate Policy*, Edward Elgar Publishing, 2024, pp. 209–212 · [DOI](https://doi.org/10.4337/9781802209204.ch39)
 
-- **Regulatory Controls in the Canadian Wine Sector**  
+- **Regulatory Controls in the Canadian Wine Sector**\
   In Theodore Georgopoulos (ed.), *Administrative Controls in the Wine Sector*, Mare & Martin, 2021, pp. 341–367 · [Publisher](https://www.mareetmartin.com/livre/les-controles-administratifs-du-vin)
 
 ### Non-Refereed Articles
 
-- **La sagesse du législateur québécois et la médiation : comment la théorie des jeux appuie son coup de pouce**  
+- **La sagesse du législateur québécois et la médiation : comment la théorie des jeux appuie son coup de pouce**\
   *Journal d’arbitrage et de médiation canadien*, Vol. 26, No. 1, 2017, pp. 25–30 *(Cited by the Centre de traduction et de terminologie juridiques)*
 
 ## Preregistrations
 
-- **Youth perceptions of climate change and pro-environmental behaviors: The role of attachment theory and parent-child discussions** (with Jean-François Bureau, Audrey-Ann Deneault, Nicole Racine & Stefania Maggi)  
+- **Youth perceptions of climate change and pro-environmental behaviors: The role of attachment theory and parent-child discussions** (with Jean-François Bureau, Audrey-Ann Deneault, Nicole Racine & Stefania Maggi)\
   *OSF Registries*, August 2026 · [DOI](https://doi.org/10.17605/OSF.IO/M9ABK)
 
-- **Climate distress and attachment security among French-speaking youth in a minority context: The role of parent–child conversations** (with Jean-François Bureau, Audrey-Ann Deneault, Nicole Racine & Ariane Gauthier)  
+- **Climate distress and attachment security among French-speaking youth in a minority context: The role of parent–child conversations** (with Jean-François Bureau, Audrey-Ann Deneault, Nicole Racine & Ariane Gauthier)\
   *OSF Registries*, July 2026 · [DOI](https://doi.org/10.17605/OSF.IO/UHT64)
 
-- **Mapping the Psychological Structure of Climate Policy Support** (with Ariane Gauthier, Audrey-Ann Deneault & Jessica A. Stern)  
+- **Mapping the Psychological Structure of Climate Policy Support** (with Ariane Gauthier, Audrey-Ann Deneault & Jessica A. Stern)\
   *OSF Registries*, July 2025 · [DOI](https://doi.org/10.17605/OSF.IO/5DSV7)
 
-- **Climate Worry, Attachment, and Mental Health** (with Audrey-Ann Deneault & Jessica A. Stern)  
+- **Climate Worry, Attachment, and Mental Health** (with Audrey-Ann Deneault & Jessica A. Stern)\
   *OSF Registries*, February 2024 · [DOI](https://doi.org/10.17605/OSF.IO/HMVBZ)
 
 ## Awards, Fellowships & Honours
 
-- **Doctoral Completion Award**, University of Toronto ($18,000), 2024–2025
+- **Doctoral Completion Award**, University of Toronto (\$18,000), 2024–2025
 - **Swaantje Mondt Visiting Scholar Grant**, Utrecht University (€2,500), 2024
 - **SSHRC Canada Graduate Scholarship – Doctoral**, (\$105,000), 2021–2024 · [Award Announcement](https://sshrc-crsh.canada.ca/results-resultats/recipients-recipiendaires/2020/cgs_doctoral-besc_doctorat-eng.aspx)
 - **SSHRC Canada Graduate Scholarship – Master’s**, (\$17,500), 2020–2021 · [Award Announcement](https://sshrc-crsh.canada.ca/results-resultats/recipients-recipiendaires/2019/cgs_masters-besc_maitrise-eng.aspx)
 - **Dean’s Honour List**, University of Ottawa, 2015, 2017–2019
-- **Environmental Law Essay Contest Prize**, University of Ottawa ($250), 2019
-- **Best Appellate Memorial**, *Professional Responsibility and the Practice of Law*, University of Ottawa ($100), 2019
-- **Me Anwar Chami Scholarship for Excellence in International Law**, University of Ottawa ($5,000), 2018
+- **Environmental Law Essay Contest Prize**, University of Ottawa (\$250), 2019
+- **Best Appellate Memorial**, *Professional Responsibility and the Practice of Law*, University of Ottawa (\$100), 2019
+- **Me Anwar Chami Scholarship for Excellence in International Law**, University of Ottawa (\$5,000), 2018
 - **Second Best Oralist**, Philip C. Jessup International Law Moot – Canadian Rounds, 2017
-- **Merit Scholarship for Academic Performance**, University of Ottawa ($1,000), 2017
-- **French-Language Studies Scholarship**, Government of Manitoba ($7,500), 2014–2016
-- **Best Presentation Award**, Undergraduate Research Opportunity Program (UROP) Symposium, University of Ottawa ($1,000), 2014
-- **Undergraduate Research Opportunity Program (UROP) Grant**, University of Ottawa ($1,000), 2014
-- **Spartacus Prize**, University of Ottawa ($250), 2013
-- **French-Language Access Scholarship**, University of Ottawa ($4,000), 2011–2015
-- **Admission Scholarship**, University of Ottawa ($12,000), 2011–2015
+- **Merit Scholarship for Academic Performance**, University of Ottawa (\$1,000), 2017
+- **French-Language Studies Scholarship**, Government of Manitoba (\$7,500), 2014–2016
+- **Best Presentation Award**, Undergraduate Research Opportunity Program (UROP) Symposium, University of Ottawa (\$1,000), 2014
+- **Undergraduate Research Opportunity Program (UROP) Grant**, University of Ottawa (\$1,000), 2014
+- **Spartacus Prize**, University of Ottawa (\$250), 2013
+- **French-Language Access Scholarship**, University of Ottawa (\$4,000), 2011–2015
+- **Admission Scholarship**, University of Ottawa (\$12,000), 2011–2015
 
 ## Selected Presentations (17 of 38)
 
-- **International Pilot Workshop Series on Generative AI in Legal Education** (with Doug Sarro)  
+- **International Pilot Workshop Series on Generative AI in Legal Education** (with Doug Sarro)\
   *Workshop Series* (non-refereed), August 2026
 
-- **Climate Duties Under the Law of the Sea**  
+- **Climate Duties Under the Law of the Sea**\
   *The Present and the Future of Maritime Law: National and International Perspectives*, Ottawa (panel, non-refereed), March 2026
 
-- **The Psychological Impacts of Climate Change and the Potential and Challenges of Climate Litigation Raising Claims of Eco-Anxiety**  
+- **The Psychological Impacts of Climate Change and the Potential and Challenges of Climate Litigation Raising Claims of Eco-Anxiety**\
   *Reframing Mental Health Law: Emerging Controversies and Cross-Sector Perspectives Conference*, Ottawa (non-refereed), October 2025 · [Video](https://youtu.be/f1MCXseTvI0)
 
-- **The Emergence of a Climate Common Law?**  
+- **The Emergence of a Climate Common Law?**\
   *Canadian Law & Economics Association (CLEA) Annual Conference*, Toronto (peer-reviewed), October 2025
 
-- **How Owner-Protective Doctrines Shape Climate Change Zoning Reforms**  
+- **How Owner-Protective Doctrines Shape Climate Change Zoning Reforms**\
   *Ottawa–Queen’s Works in Progress Workshop*, Kingston (non-refereed), April 2025
 
-- **Court of Appeal Decision in *Mathur et al. v. Ontario***  
+- **Court of Appeal Decision in *Mathur et al. v. Ontario***\
   *University of Toronto Faculty of Law Snap Panel on Climate Justice* (panel, non-refereed), November 2024 · [Video](https://www.youtube.com/watch?v=fjtovysIh5s)
 
-- **The Association Between Climate Emotions and Mental Health: A Meta-Analysis** (with Audrey-Ann Deneault, Chloé Charest-St-Onge, Shanna With, Laurélie Dubé, Rhéa Rocque, Nicole Racine & Jean-François Bureau)  
+- **The Association Between Climate Emotions and Mental Health: A Meta-Analysis** (with Audrey-Ann Deneault, Chloé Charest-St-Onge, Shanna With, Laurélie Dubé, Rhéa Rocque, Nicole Racine & Jean-François Bureau)\
   *International Attachment Conference*, Rouen, France (symposium, peer-reviewed), July 2024
 
-- **The Law and Psychology of Climate Emotions** (with Audrey-Ann Deneault)  
+- **The Law and Psychology of Climate Emotions** (with Audrey-Ann Deneault)\
   *Canadian Law and Society Association (CLSA) Annual Conference*, Montreal (peer-reviewed), June 2024
 
-- **Families Without a Home: Barriers to Shared Family Spaces** (with Steve Lorteau, Yukiko Kobayashi Lui & Audrey-Ann Deneault)  
+- **Families Without a Home: Barriers to Shared Family Spaces** (with Steve Lorteau, Yukiko Kobayashi Lui & Audrey-Ann Deneault)\
   *Feminist Legal Theory and the Family Conference*, Toronto (peer-reviewed), May 2024
 
-- **A Climate Common Law?** (with Rakhyun E. Kim)  
+- **A Climate Common Law?** (with Rakhyun E. Kim)\
   *Conference on Empirical Legal Studies (CELS)*, Chicago (peer-reviewed), October 2023
 
-- **Recentering the State in International Climate Change Law**  
+- **Recentering the State in International Climate Change Law**\
   *Conference on Earth System Governance*, Radboud, Netherlands (peer-reviewed), October 2023
 
-- **A Climate Common Law?** (with Rakhyun E. Kim)  
+- **A Climate Common Law?** (with Rakhyun E. Kim)\
   *Graduate Student Workshop in Justice, Ecology, Law and Place (JELP)*, Virtual (peer-reviewed), February 2023
 
-- **Assessing the Effect of Unitarianism and Federalism on Greenhouse Gas Emissions**  
+- **Assessing the Effect of Unitarianism and Federalism on Greenhouse Gas Emissions**\
   *Canadian Law & Economics Association (CLEA) Annual Conference*, Toronto (peer-reviewed), October 2022
 
-- **Assessing the Effect of Unitarianism and Federalism on Greenhouse Gas Emissions**  
+- **Assessing the Effect of Unitarianism and Federalism on Greenhouse Gas Emissions**\
   *Conference on Earth System Governance*, Toronto (peer-reviewed), October 2022
 
-- **The Emerging Network of Transnational Climate Litigation** (with Rakhyun E. Kim)  
+- **The Emerging Network of Transnational Climate Litigation** (with Rakhyun E. Kim)\
   *Carleton Graduate Legal Studies Conference*, Toronto (peer-reviewed), October 2022
 
-- **Recentering the State in International Climate Change Law**  
+- **Recentering the State in International Climate Change Law**\
   *Canadian Council on International Law (CCIL) Annual Conference*, Ottawa (peer-reviewed), October 2021
 
-- **Assessing the Effect of Unitarianism and Federalism on Greenhouse Gas Emissions**  
+- **Assessing the Effect of Unitarianism and Federalism on Greenhouse Gas Emissions**\
   *Carleton Graduate Legal Studies Conference*, Ottawa (peer-reviewed), May 2021
 
 ## Public Scholarship & Media
 
 ### Public Commentary
 
-- **Les centres de données se multiplient au Québec, avec étonnamment peu de débats**, *La Conversation Canada*, November 18, 2026 *(>1,000 reads; republished in Réseau d’information municipale, OnePlanete)*
-- **Municipal governments are often slow to act, except when FIFA comes to town**, *The Conversation Canada*, June 10, 2026 *(>5,000 reads; republished in London Free Press, Next City, Housing and Land Rights Network)*
-- **Cyclists may be right to run stop signs and red lights. Here’s why**, *The Conversation Canada*, November 4, 2025 *(>138,000 reads; republished in Future of Good, Planetizen, Waterloo Region Record)*
-- **Les cyclistes ont peut-être raison de brûler arrêts et feux rouges. Voici pourquoi**, *La Conversation Canada*, October 30, 2025 *(>74,000 reads; republished in Protégez-Vous, Observatoire du vélo, Réseau d’information municipale)*
-- **Using the notwithstanding clause to evict the homeless shows the limits of municipal politics** (with Oliver Chan), *The Conversation Canada*, November 27, 2024 *(>5,000 reads; republished in The Canadian Press, Winnipeg Free Press, The Hamilton Spectator)*
-- **Emotions may matter more than facts in shaping individual support for renewable energy, new study shows** (with Parker Muzzerall & Audrey-Ann Deneault), *The Conversation Canada*, June 20, 2024 *(>8,400 reads; republished in The Canadian Press, Winnipeg Free Press)*
-- **Fossil fuel subsidies cost Canadians a lot more money than the carbon tax**, *The Conversation Canada*, April 1, 2024 *(>38,000 reads; cited in DNV Energy Transition Outlook 2024; republished in The Canadian Press, The Tyee, Winnipeg Free Press)*
-- **How Canadian Courts are taking on climate change** (with Andrew Green), *The Conversation Canada*, January 4, 2024 *(>8,000 reads; republished in University of Toronto Nexus Magazine, Winnipeg Free Press)*
-- **Engage, Educate and Empower: The 3 Es to discuss climate change with children** (with Audrey-Ann Deneault, Nicole Racine & Jean-François Bureau), *The Conversation Canada*, July 9, 2023 *(>5,000 reads; republished in The Globe and Mail, The Canadian Press, Winnipeg Free Press)*
-- **For fossil-fuel emitting governments, climate action should start at home**, *The Conversation Canada*, April 19, 2023 *(>5,700 reads; republished in Yahoo News, The Daily Courier, Penticton Herald)*
+- **Les centres de données se multiplient au Québec, avec étonnamment peu de débats**, *La Conversation Canada*, November 18, 2026 *(\>1,000 reads; republished in Réseau d’information municipale, OnePlanete)*
+- **Municipal governments are often slow to act, except when FIFA comes to town**, *The Conversation Canada*, June 10, 2026 *(\>5,000 reads; republished in London Free Press, Next City, Housing and Land Rights Network)*
+- **Cyclists may be right to run stop signs and red lights. Here’s why**, *The Conversation Canada*, November 4, 2025 *(\>138,000 reads; republished in Future of Good, Planetizen, Waterloo Region Record)*
+- **Les cyclistes ont peut-être raison de brûler arrêts et feux rouges. Voici pourquoi**, *La Conversation Canada*, October 30, 2025 *(\>74,000 reads; republished in Protégez-Vous, Observatoire du vélo, Réseau d’information municipale)*
+- **Using the notwithstanding clause to evict the homeless shows the limits of municipal politics** (with Oliver Chan), *The Conversation Canada*, November 27, 2024 *(\>5,000 reads; republished in The Canadian Press, Winnipeg Free Press, The Hamilton Spectator)*
+- **Emotions may matter more than facts in shaping individual support for renewable energy, new study shows** (with Parker Muzzerall & Audrey-Ann Deneault), *The Conversation Canada*, June 20, 2024 *(\>8,400 reads; republished in The Canadian Press, Winnipeg Free Press)*
+- **Fossil fuel subsidies cost Canadians a lot more money than the carbon tax**, *The Conversation Canada*, April 1, 2024 *(\>38,000 reads; cited in DNV Energy Transition Outlook 2024; republished in The Canadian Press, The Tyee, Winnipeg Free Press)*
+- **How Canadian Courts are taking on climate change** (with Andrew Green), *The Conversation Canada*, January 4, 2024 *(\>8,000 reads; republished in University of Toronto Nexus Magazine, Winnipeg Free Press)*
+- **Engage, Educate and Empower: The 3 Es to discuss climate change with children** (with Audrey-Ann Deneault, Nicole Racine & Jean-François Bureau), *The Conversation Canada*, July 9, 2023 *(\>5,000 reads; republished in The Globe and Mail, The Canadian Press, Winnipeg Free Press)*
+- **For fossil-fuel emitting governments, climate action should start at home**, *The Conversation Canada*, April 19, 2023 *(\>5,700 reads; republished in Yahoo News, The Daily Courier, Penticton Herald)*
 
 ### Selected Interviews
 
@@ -298,5 +298,5 @@ I serve as Principal Investigator (\$39,890) and Co-Investigator (\$1,249,121) o
 
 - **Member**, International Expert Group on Global Perspectives on Corporate Climate Legal Tactics, British Institute of International and Comparative Law (2023 – present)
 - **Research Fellow**, Earth System Governance Project (2021 – present)
-- **Member**, Law Society of Ontario,  (2020 – present)
+- **Member**, Law Society of Ontario, (2020 – present)
 - **Languages:** French (native), English (native)
