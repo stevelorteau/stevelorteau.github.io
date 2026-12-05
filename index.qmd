@@ -1,7 +1,7 @@
 ---
 title: "Steve Lorteau, SJD"
 subtitle: "Professeur, Département de droit — Université du Québec en Outaouais (UQO)"
-image: files/profile.jpg
+image: files/profile.jpeg
 about:
   template: trestles
   image-shape: round
@@ -23,10 +23,18 @@ about:
 
 ## Research Interests
 
-I am an interdisciplinary legal researcher and tenure-track professor at the Université du Québec en Outaouais (UQO). My research sits at the intersection of **climate change law**, **Canadian municipal law**, **climate change litigation**, **environmental psychology**, and **generative AI in legal education**.
+I am an interdisciplinary legal researcher and tenure-track law professor at the Université du Québec en Outaouais (UQO). My research sits at the intersection of **climate change law**, **Canadian municipal law**, **climate change litigation**, **environmental psychology**, and **generative AI in legal education**. I am non-practising member of the Law Socieyty of Ontario.
 
 ## Current Projects
 
 * **Municipal Zoning & AI Infrastructure:** Examining institutional frictions in municipal zoning and governance of data centers in Quebec.
 * **Climate Emotions & Litigation:** Empirical and longitudinal investigations into climate distress, coping mechanisms, and psychological harms in climate litigation.
 * **Generative AI in Legal Pedagogy:** Developing practical frameworks and empirical evaluations for integrating AI tools into law school curricula.
+
+## Research Collaborations & Methods
+
+I welcome interdisciplinary research collaborations, particularly in **network analysis**, **empirical socio-legal and environmental psychology studies**, **municipal zoning and AI infrastructure governance**, and **generative AI in legal education**.
+
+- **Network Analysis & Quantitative Methods:** Experienced in psychometric network modeling (including regularized partial correlation / EBICglasso networks, node centrality and bridge/redundancy diagnostics, and longitudinal/cohort analyses) alongside legal doctrinal and comparative research.
+- **Potential Collaborators:** Open to working with legal scholars, psychologists, urban planners, data scientists, and public policy researchers on co-authored articles, grant proposals, and empirical protocols.
+- **Get in Touch:** Feel free to reach out at [steve.lorteau@uqo.ca](mailto:steve.lorteau@uqo.ca) with project ideas, datasets, or grant opportunities.
