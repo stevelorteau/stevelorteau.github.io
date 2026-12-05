@@ -6,10 +6,8 @@ project:
 
 website:
   title: "Steve Lorteau"
-  site-url: "https://stevelorteau.github.io"
   navbar:
-    background: primary
-left:
+    left:
       - href: index.qmd
         text: Home
       - href: research.qmd
