@@ -11,9 +11,6 @@ format:
     transition: fade
     incremental: false
     embed-resources: true
-  pptx:
-    slide-level: 2
-    reference-doc: reference.pptx
 ---
 
 ## Agenda
