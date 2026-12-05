@@ -4,11 +4,13 @@ title: "Presentations & Workshops"
 
 ## 2026
 
-* **Les procédures abusives dans le contexte du zonage et de l'aménagement** (3 décembre 2026) — Présentation lors du Congrès annuel 2026 du Barreau de l'Outaouais *(en français)*  
-  [HTML Slides](slides/procedures-abusives-zonage-2026/index.html) · [PowerPoint (.pptx)](<slides/procedures-abusives-zonage-2026/Les procédures abusives dans le contexte du zonage et de l'aménagement.pptx>)
+### Les procédures abusives dans le contexte du zonage et de l'aménagement {#procedures-abusives-zonage-2026}
 
-* **Rencontre d'information sur les postes d'auxiliaire juridique** — *Département de droit, UQO*  
+*3 décembre 2026 — Présentation lors du Congrès annuel 2026 du Barreau de l'Outaouais (en français)*\
+[Download Slides (PPTX)](slides/procedures-abusives-zonage-2026/Les%20procédures%20abusives%20dans%20le%20contexte%20du%20zonage%20et%20de%20l'aménagement.pptx)
+
+- **Rencontre d'information sur les postes d'auxiliaire juridique** — *Département de droit, UQO*\
   [View HTML Slides](files/slides/auxiliaire-juridique.html) · [Download PDF](files/slides/auxiliaire-juridique.pdf)
 
-* **Data Centers and Municipal Zoning in Quebec** — *Midis de la recherche, UQO*  
+- **Data Centers and Municipal Zoning in Quebec** — *Midis de la recherche, UQO*\
   [Download Slides (PPTX)](files/slides/data-centers-uqo.pptx)
