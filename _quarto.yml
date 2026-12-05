@@ -2,6 +2,7 @@ project:
   type: website
   resources:
     - "files/**"
+    - "slides/**/*.pptx"
 
 website:
   title: "Steve Lorteau"
@@ -18,10 +19,10 @@ website:
       - href: cv.qmd
         text: CV
     right:
-      - icon: github
-        href: https://github.com/YOUR-USERNAME
       - text: "ORCID"
-        href: https://orcid.org/YOUR-ORCID
+        href: https://orcid.org/0000-0003-4868-3966
+      - text: "Google Scholar"
+        href: https://scholar.google.com/citations?user=P0yeQYAAAAAJ
 
 format:
   html:

@@ -4,8 +4,8 @@ title: "Presentations & Workshops"
 
 ## 2026
 
-* **Les procédures abusives dans le contexte du zonage et de l'aménagement** (3 décembre 2026) — Présentation lors du Congrès annuel 2026 du Barreau de l'Outaouais  
-  [HTML Slides](files/slides/procedures-abusives-zonage-2026/index.html) · [PowerPoint (.pptx)](<files/slides/procedures-abusives-zonage-2026/Les procédures abusives dans le contexte du zonage et de l'aménagement.pptx>)
+* **Les procédures abusives dans le contexte du zonage et de l'aménagement** (3 décembre 2026) — Présentation lors du Congrès annuel 2026 du Barreau de l'Outaouais *(en français)*  
+  [HTML Slides](slides/procedures-abusives-zonage-2026/index.html) · [PowerPoint (.pptx)](<slides/procedures-abusives-zonage-2026/Les procédures abusives dans le contexte du zonage et de l'aménagement.pptx>)
 
 * **Rencontre d'information sur les postes d'auxiliaire juridique** — *Département de droit, UQO*  
   [View HTML Slides](files/slides/auxiliaire-juridique.html) · [Download PDF](files/slides/auxiliaire-juridique.pdf)
