@@ -9,13 +9,15 @@ website:
   site-url: "https://stevelorteau.github.io"
   navbar:
     background: primary
-    left:
+left:
       - href: index.qmd
         text: Home
       - href: research.qmd
         text: Research
+      - href: km.qmd
+        text: Knowledge Mobilization
       - href: presentations.qmd
-        text: Presentations & Teaching
+        text: Presentations
       - href: cv.qmd
         text: CV
     right:
