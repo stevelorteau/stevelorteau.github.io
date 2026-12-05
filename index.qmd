@@ -1,5 +1,5 @@
 ---
-title: "Steve Lorteau, S.J.D."
+title: "Steve Lorteau, SJD"
 subtitle: "Professeur, Département de droit — Université du Québec en Outaouais (UQO)"
 image: files/profile.jpg
 about:
